@@ -25,7 +25,7 @@ int main(){
         }
     }
     // Method #2
-    auto it = s.find('j');
+    set<char>::iterator it = s.find('j');
     if (it == s.end()){
         cout << "element not found" << endl;
     } else {
