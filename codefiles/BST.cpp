@@ -57,8 +57,6 @@ void queue_BFS(BSTnode *root){
     return;
 }
 
-
-
 BSTnode *addNode(BSTnode *root, int value){
 	if (root == nullptr){
 		root = new BSTnode;
@@ -150,7 +148,6 @@ void postOrder(BSTnode *root){
 }
 
 int main() {
-
 	BSTnode *root = nullptr;
 	root = addNode(root, 1);
 	root = addNode(root, 3);
