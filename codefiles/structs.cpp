@@ -3,7 +3,9 @@
 #include <string>
 #include <cmath>
 #include <vector>
+
 using namespace std;
+
 struct car {
     int age;
     string make;
@@ -11,6 +13,7 @@ struct car {
     int mpg;
     int miles;
 };
+
 int main(){
     car myCar;
     myCar.age = 5;
